@@ -1,0 +1,32 @@
+All Categories:
+BOOKS
+COMPUTERS
+ELECTRONICS
+APPAREL & SHOES
+DIGITAL DOWNLOADS
+JEWELRY
+GIFT CARDS
+
+Selected Category: Digital downloads
+Product Count: 3
+
+--- Selected Products ---
+
+Product 1:
+Name: Music 2
+Price: 3.00
+URL: https://demowebshop.tricentis.com/music-2
+Added to Cart ✓ | Cart Count: 1
+
+Product 2:
+Name: Music 2
+Price: 10.00
+URL: https://demowebshop.tricentis.com/music-album-1
+Added to Cart ✓ | Cart Count: 2
+
+--- Cart Details ---
+Item 1: Price=3.00 | Total=3.00
+Item 2: Price=10.00 | Total=10.00
+Expected Cart Total: $13.0
+
+Checkout reached. Registration completed. Stopped before payment.
